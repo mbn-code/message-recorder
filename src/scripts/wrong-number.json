@@ -1,0 +1,88 @@
+{
+  "id": "wrong-number",
+  "name": "Wrong Number",
+  "skin": "imessage",
+  "contact": {
+    "name": "+1 (415) 555-0132"
+  },
+  "items": [
+    { "type": "delay", "duration": 800 },
+    { "type": "typing", "sender": "them", "duration": 1600 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "hey!! it's maya from the gym 😊 marcus gave me your number"
+    },
+    { "type": "delay", "duration": 1400 },
+    { "type": "typing", "sender": "me", "duration": 1800 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "i think you have the wrong number"
+    },
+    { "type": "delay", "duration": 1100 },
+    { "type": "typing", "sender": "them", "duration": 1300 },
+    { "type": "message", "sender": "them", "content": "wait" },
+    { "type": "delay", "duration": 600 },
+    { "type": "message", "sender": "them", "content": "is this not jake" },
+    { "type": "delay", "duration": 900 },
+    { "type": "typing", "sender": "me", "duration": 2200 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "nope. but now i need to know why marcus is giving out random numbers"
+    },
+    { "type": "delay", "duration": 1300 },
+    { "type": "typing", "sender": "them", "duration": 1500 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "omg i'm so embarrassed 😭😭"
+    },
+    { "type": "delay", "duration": 700 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "i'm deleting this number forever"
+    },
+    { "type": "delay", "duration": 1000 },
+    { "type": "typing", "sender": "me", "duration": 2400 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "don't. for what it's worth, jake sounds like he's missing out"
+    },
+    { "type": "delay", "duration": 1800 },
+    { "type": "typing", "sender": "them", "duration": 2000 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "are you flirting with a wrong number rn"
+    },
+    { "type": "delay", "duration": 900 },
+    { "type": "typing", "sender": "me", "duration": 1400 },
+    { "type": "message", "sender": "me", "content": "depends. is it working" },
+    { "type": "delay", "duration": 2000 },
+    { "type": "typing", "sender": "them", "duration": 1600 },
+    { "type": "message", "sender": "them", "content": "...maybe" },
+    { "type": "delay", "duration": 700 },
+    { "type": "message", "sender": "them", "content": "i'm maya btw" },
+    { "type": "delay", "duration": 900 },
+    { "type": "typing", "sender": "me", "duration": 1300 },
+    { "type": "message", "sender": "me", "content": "leo. so. gym, saturday?" },
+    { "type": "delay", "duration": 1200 },
+    { "type": "typing", "sender": "them", "duration": 1500 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "you don't even know which gym 💀"
+    },
+    { "type": "delay", "duration": 900 },
+    { "type": "typing", "sender": "me", "duration": 1700 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "guess i'll have to keep this number then"
+    }
+  ]
+}

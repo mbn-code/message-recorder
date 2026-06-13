@@ -1,0 +1,220 @@
+{
+  "id": "sunday-shift",
+  "name": "The Sunday Shift",
+  "skin": "messenger",
+  "contact": {
+    "name": "Greg (Manager)",
+    "presence": "Active 24m ago"
+  },
+  "items": [
+    {
+      "type": "delay",
+      "duration": 800
+    },
+    {
+      "type": "typing",
+      "sender": "them",
+      "duration": 1500
+    },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "I need you in tomorrow. 7am."
+    },
+    {
+      "type": "delay",
+      "duration": 1300
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 1400
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "tomorrow is my day off? i have plans"
+    },
+    {
+      "type": "delay",
+      "duration": 1100
+    },
+    {
+      "type": "typing",
+      "sender": "them",
+      "duration": 2000
+    },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Dave quit. Not my problem you made plans."
+    },
+    {
+      "type": "delay",
+      "duration": 800
+    },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Be there at 7 or don't bother coming in Monday."
+    },
+    {
+      "type": "delay",
+      "duration": 1800
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 2200
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "just so i understand correctly: if i don't cover dave's shift on my scheduled day off, you're firing me?"
+    },
+    {
+      "type": "delay",
+      "duration": 1500
+    },
+    {
+      "type": "typing",
+      "sender": "them",
+      "duration": 1300
+    },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Glad we understand each other 👍"
+    },
+    {
+      "type": "delay",
+      "duration": 1600
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 2400
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "perfect. screenshotted and forwarded to HR"
+    },
+    {
+      "type": "delay",
+      "duration": 900
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 1800
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "you remember the retaliation policy you signed in march right"
+    },
+    {
+      "type": "delay",
+      "duration": 2600
+    },
+    {
+      "type": "typing",
+      "sender": "them",
+      "duration": 2000
+    },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "You can't screenshot work conversations."
+    },
+    {
+      "type": "delay",
+      "duration": 1000
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 1500
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "you messaged my personal account, greg"
+    },
+    {
+      "type": "delay",
+      "duration": 2200
+    },
+    {
+      "type": "typing",
+      "sender": "them",
+      "duration": 2400
+    },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Look. Let's all calm down. Forget tomorrow, take your day."
+    },
+    {
+      "type": "delay",
+      "duration": 1200
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 1900
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "already forgotten. oh and one more thing"
+    },
+    {
+      "type": "delay",
+      "duration": 900
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 2100
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "dave didn't quit. he's my roommate. he showed me the texts you sent him too"
+    },
+    {
+      "type": "delay",
+      "duration": 2400
+    },
+    {
+      "type": "typing",
+      "sender": "them",
+      "duration": 2200
+    },
+    {
+      "type": "stop-typing",
+      "duration": 1000
+    },
+    {
+      "type": "typing",
+      "sender": "them",
+      "duration": 1600
+    },
+    {
+      "type": "stop-typing",
+      "duration": 1400
+    },
+    {
+      "type": "typing",
+      "sender": "me",
+      "duration": 1300
+    },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "see you monday greg 😊"
+    }
+  ]
+}

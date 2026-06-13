@@ -1,131 +1,112 @@
-import { Skin } from "@/types";
+import { Skin, ContactInfo } from "@/types";
+import { SF_FONT_STACK } from "@/constants/device";
 
 export interface SkinConfig {
   name: string;
+  /** Whether the app chrome is rendered in dark mode (drives status bar + keyboard appearance) */
+  dark: boolean;
   colors: {
-    primary: string;
-    secondary: string;
     background: string;
-    text: string;
     bubbleMe: string;
     bubbleThem: string;
     bubbleTextMe: string;
     bubbleTextThem: string;
-    inputBackground: string;
     statusText: string;
   };
-  fonts: {
-    header: string;
-    body: string;
-  };
-  borderRadius: string;
-  avatarSize: string;
+  font: string;
 }
+
+// Presence is intentionally unset — each skin falls back to its app's
+// native wording ("online", "Active now", …).
+export const DEFAULT_CONTACT: ContactInfo = {
+  name: "Juliet",
+  username: "juliet_capulet",
+};
+
+// The local user, shown only where an app puts your own name/avatar on your
+// messages (e.g. Discord). Scripts can override via `self`.
+export const DEFAULT_SELF: ContactInfo = {
+  name: "alex",
+  username: "alex",
+};
 
 export const SKIN_CONFIGS: Record<Skin, SkinConfig> = {
   imessage: {
     name: "iMessage",
+    dark: false,
     colors: {
-      primary: "#007AFF",
-      secondary: "#34C759",
       background: "#FFFFFF",
-      text: "#000000",
       bubbleMe: "#007AFF",
       bubbleThem: "#E9E9EB",
       bubbleTextMe: "#FFFFFF",
       bubbleTextThem: "#000000",
-      inputBackground: "#F2F2F7",
       statusText: "#8E8E93",
     },
-    fonts: {
-      header: "Inter",
-      body: "Inter",
+    font: SF_FONT_STACK,
+  },
+  whatsapp: {
+    name: "WhatsApp",
+    dark: false,
+    colors: {
+      background: "#EFEAE2",
+      bubbleMe: "#D9FDD3",
+      bubbleThem: "#FFFFFF",
+      bubbleTextMe: "#111B21",
+      bubbleTextThem: "#111B21",
+      statusText: "#667781",
     },
-    borderRadius: "18px",
-    avatarSize: "36px",
+    font: SF_FONT_STACK,
   },
   instagram: {
     name: "Instagram",
+    dark: true,
     colors: {
-      primary: "#FFFFFF",
-      secondary: "#0095F6",
       background: "#000000",
-      text: "#FFFFFF",
       bubbleMe: "#3797F0",
       bubbleThem: "#262626",
       bubbleTextMe: "#FFFFFF",
       bubbleTextThem: "#FFFFFF",
-      inputBackground: "#000000",
       statusText: "#A8A8A8",
     },
-    fonts: {
-      header: "Inter",
-      body: "Inter",
-    },
-    borderRadius: "24px",
-    avatarSize: "28px",
+    font: SF_FONT_STACK,
   },
   messenger: {
     name: "Messenger",
+    dark: false,
     colors: {
-      primary: "#0084FF",
-      secondary: "#00D2FF",
       background: "#FFFFFF",
-      text: "#000000",
       bubbleMe: "#0084FF",
-      bubbleThem: "#E4E6EB",
+      bubbleThem: "#F0F0F0",
       bubbleTextMe: "#FFFFFF",
       bubbleTextThem: "#000000",
-      inputBackground: "#F0F2F5",
       statusText: "#8E8E93",
     },
-    fonts: {
-      header: "Inter",
-      body: "Inter",
-    },
-    borderRadius: "18px",
-    avatarSize: "40px",
+    font: SF_FONT_STACK,
   },
   discord: {
     name: "Discord",
+    dark: true,
     colors: {
-      primary: "#5865F2",
-      secondary: "#3BA55D",
       background: "#313338",
-      text: "#FFFFFF",
       bubbleMe: "transparent",
       bubbleThem: "transparent",
       bubbleTextMe: "#DBDEE1",
       bubbleTextThem: "#DBDEE1",
-      inputBackground: "#383A40",
       statusText: "#949BA4",
     },
-    fonts: {
-      header: "Inter",
-      body: "Inter",
-    },
-    borderRadius: "4px",
-    avatarSize: "40px",
+    font: `"gg sans", "Inter", ${SF_FONT_STACK}`,
   },
   tiktok: {
     name: "TikTok",
+    dark: false,
     colors: {
-      primary: "#FE2C55",
-      secondary: "#25F4EE",
       background: "#FFFFFF",
-      text: "#000000",
       bubbleMe: "#FE2C55",
       bubbleThem: "#F1F1F2",
       bubbleTextMe: "#FFFFFF",
-      bubbleTextThem: "#000000",
-      inputBackground: "#F1F1F2",
+      bubbleTextThem: "#161823",
       statusText: "#8E8E93",
     },
-    fonts: {
-      header: "Inter",
-      body: "Inter",
-    },
-    borderRadius: "12px",
-    avatarSize: "40px",
+    font: SF_FONT_STACK,
   },
 };

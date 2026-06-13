@@ -1,0 +1,111 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/mbn-code/message-recorder/script.schema.json",
+  "title": "Chat simulation script",
+  "description": "A scripted conversation rendered inside a faithful iPhone shell and recorded to video. Add `\"$schema\": \"./script.schema.json\"` to your script for editor autocomplete.",
+  "type": "object",
+  "required": ["id", "name", "skin", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "string",
+      "description": "Stable identifier, also used as the default output filename."
+    },
+    "name": { "type": "string", "description": "Human-readable title." },
+    "skin": {
+      "description": "Which app to recreate.",
+      "enum": [
+        "imessage",
+        "whatsapp",
+        "instagram",
+        "messenger",
+        "discord",
+        "tiktok"
+      ]
+    },
+    "contact": {
+      "$ref": "#/$defs/contact",
+      "description": "The person you are talking to (header avatar/name, presence)."
+    },
+    "self": {
+      "$ref": "#/$defs/contact",
+      "description": "You — only shown where an app labels your own messages (Discord)."
+    },
+    "items": {
+      "type": "array",
+      "description": "The timeline, played top to bottom.",
+      "items": { "$ref": "#/$defs/item" }
+    }
+  },
+  "$defs": {
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "username": {
+          "type": "string",
+          "description": "@handle (Instagram/Discord)."
+        },
+        "avatarUrl": {
+          "type": "string",
+          "description": "Avatar image URL; omit for the platform placeholder."
+        },
+        "presence": {
+          "type": "string",
+          "description": "Subtitle line, e.g. 'Active now', 'last seen today at 21:08'."
+        },
+        "verified": { "type": "boolean" }
+      },
+      "required": ["name"]
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "enum": ["message", "typing", "stop-typing", "delay"],
+          "description": "message: a bubble appears. typing: show the typing indicator (for 'me' this drives the keyboard). stop-typing: dots vanish with no message. delay: pause."
+        },
+        "sender": {
+          "enum": ["me", "them"],
+          "description": "Required for 'message' and 'typing'."
+        },
+        "content": {
+          "type": "string",
+          "description": "Message text. A lone URL becomes a rich link card (iMessage); 1–3 emoji render large and bubble-less."
+        },
+        "duration": {
+          "type": "number",
+          "description": "Milliseconds — typing length, delay length, or stop-typing pause."
+        },
+        "reaction": {
+          "enum": ["heart", "like", "dislike", "haha", "emphasize", "question"],
+          "description": "A tapback badge on this bubble (iMessage)."
+        },
+        "preview": {
+          "$ref": "#/$defs/preview",
+          "description": "Explicit rich-link metadata for a URL message."
+        }
+      }
+    },
+    "preview": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string" },
+        "domain": { "type": "string" },
+        "image": {
+          "type": "string",
+          "description": "Hero image URL; when set the card shows a real photo."
+        },
+        "glyph": {
+          "type": "string",
+          "description": "Hero emoji used when no image is given."
+        }
+      }
+    }
+  }
+}

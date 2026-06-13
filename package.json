@@ -2,11 +2,22 @@
   "name": "message-recorder",
   "version": "0.1.0",
   "private": true,
+  "description": "A framework for scripting pixel-accurate iPhone chat simulations (iMessage, WhatsApp, Instagram, Messenger, Discord, TikTok) and recording them to native-resolution video.",
+  "keywords": [
+    "imessage",
+    "chat-simulator",
+    "screen-recording",
+    "ios",
+    "fake-text-messages",
+    "video-generator"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:e2e": "playwright test",
+    "record": "node tools/record.mjs"
   },
   "dependencies": {
     "date-fns": "^4.1.0",
@@ -17,6 +28,7 @@
     "react-dom": "19.2.3"
   },
   "devDependencies": {
+    "@playwright/test": "^1.60.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

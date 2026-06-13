@@ -1,0 +1,93 @@
+{
+  "id": "cat-dad",
+  "name": "Dad vs. The Cat",
+  "skin": "whatsapp",
+  "contact": {
+    "name": "Dad"
+  },
+  "items": [
+    { "type": "delay", "duration": 800 },
+    { "type": "typing", "sender": "them", "duration": 1500 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Do NOT bring that cat in the house. I am serious."
+    },
+    { "type": "delay", "duration": 1200 },
+    { "type": "typing", "sender": "me", "duration": 1800 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "dad it's raining and he was crying outside the door 😢"
+    },
+    { "type": "delay", "duration": 1000 },
+    { "type": "typing", "sender": "them", "duration": 1700 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "He is an animal. He has fur. He will be fine."
+    },
+    { "type": "delay", "duration": 800 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "We are NOT a cat family."
+    },
+    { "type": "delay", "duration": 1400 },
+    { "type": "typing", "sender": "me", "duration": 1500 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "fine. we brought him to the shelter this morning"
+    },
+    { "type": "delay", "duration": 2600 },
+    { "type": "typing", "sender": "them", "duration": 1900 },
+    { "type": "message", "sender": "them", "content": "Which shelter" },
+    { "type": "delay", "duration": 900 },
+    { "type": "typing", "sender": "me", "duration": 1200 },
+    { "type": "message", "sender": "me", "content": "why…" },
+    { "type": "delay", "duration": 1300 },
+    { "type": "typing", "sender": "them", "duration": 2100 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Your mother says shelters are full on weekends. We can hold him until they have space. That is all."
+    },
+    { "type": "delay", "duration": 1000 },
+    { "type": "typing", "sender": "me", "duration": 1100 },
+    { "type": "message", "sender": "me", "content": "dad it's tuesday" },
+    { "type": "delay", "duration": 2400 },
+    { "type": "typing", "sender": "them", "duration": 1400 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "What food does he like"
+    },
+    { "type": "delay", "duration": 1100 },
+    { "type": "typing", "sender": "me", "duration": 1300 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "you said we're not a cat family???"
+    },
+    { "type": "delay", "duration": 1700 },
+    { "type": "typing", "sender": "them", "duration": 2200 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "His name is Sergeant Whiskers. He sleeps on my chair now."
+    },
+    { "type": "delay", "duration": 800 },
+    { "type": "message", "sender": "them", "content": "Get your own chair." },
+    { "type": "delay", "duration": 1100 },
+    { "type": "typing", "sender": "me", "duration": 900 },
+    { "type": "message", "sender": "me", "content": "DAD" },
+    { "type": "delay", "duration": 1500 },
+    { "type": "typing", "sender": "them", "duration": 2000 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Bring those little fish treats when you visit. He prefers the salmon ones."
+    }
+  ]
+}

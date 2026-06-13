@@ -1,0 +1,89 @@
+{
+  "id": "inside-package",
+  "name": "The Delivery",
+  "skin": "imessage",
+  "contact": {
+    "name": "+1 (312) 555-0188"
+  },
+  "items": [
+    { "type": "delay", "duration": 800 },
+    { "type": "typing", "sender": "them", "duration": 1700 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Hi, it's your delivery driver. Package says hand-deliver only, I'm outside"
+    },
+    { "type": "delay", "duration": 1400 },
+    { "type": "typing", "sender": "me", "duration": 1500 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "i'm at work until 6, can you just leave it on the porch"
+    },
+    { "type": "delay", "duration": 1600 },
+    { "type": "typing", "sender": "them", "duration": 1800 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "The guy inside said you were home?"
+    },
+    { "type": "delay", "duration": 1800 },
+    { "type": "typing", "sender": "me", "duration": 1100 },
+    { "type": "message", "sender": "me", "content": "what guy" },
+    { "type": "delay", "duration": 800 },
+    { "type": "typing", "sender": "me", "duration": 1300 },
+    { "type": "message", "sender": "me", "content": "i live alone" },
+    { "type": "delay", "duration": 2400 },
+    { "type": "typing", "sender": "them", "duration": 2000 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "There's a man watching me from the upstairs window"
+    },
+    { "type": "delay", "duration": 1100 },
+    { "type": "typing", "sender": "me", "duration": 1400 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "that's not possible. you have the wrong house"
+    },
+    { "type": "delay", "duration": 1200 },
+    { "type": "typing", "sender": "them", "duration": 1600 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "Blue door. Number 44. Wind chimes."
+    },
+    { "type": "delay", "duration": 1500 },
+    { "type": "typing", "sender": "me", "duration": 1000 },
+    { "type": "message", "sender": "me", "content": "that's my house" },
+    { "type": "delay", "duration": 1900 },
+    { "type": "typing", "sender": "them", "duration": 1500 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "He's coming down the stairs"
+    },
+    { "type": "delay", "duration": 1000 },
+    { "type": "typing", "sender": "me", "duration": 1700 },
+    {
+      "type": "message",
+      "sender": "me",
+      "content": "LEAVE. take the package and go. i'm calling the police"
+    },
+    { "type": "delay", "duration": 2300 },
+    { "type": "typing", "sender": "me", "duration": 1200 },
+    { "type": "message", "sender": "me", "content": "hello??" },
+    { "type": "delay", "duration": 2600 },
+    { "type": "typing", "sender": "me", "duration": 1100 },
+    { "type": "message", "sender": "me", "content": "are you there???" },
+    { "type": "delay", "duration": 3000 },
+    { "type": "typing", "sender": "them", "duration": 2800 },
+    {
+      "type": "message",
+      "sender": "them",
+      "content": "This isn't the driver anymore."
+    },
+    { "type": "delay", "duration": 2000 }
+  ]
+}
